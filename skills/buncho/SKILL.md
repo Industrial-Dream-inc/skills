@@ -1,6 +1,6 @@
 ---
 name: buncho
-description: Make Japanese stories, manga (4-koma, pages, webtoon), vertical short videos, story bibles and real-city 3D scenes with BunCho from the terminal (the `buncho` CLI). Use when the user asks to write a story or script, turn a story into manga or a short video, check a manuscript for contradictions, or build a Japanese city scene. Every call is paid in DREAM from the user's BunCho account; always show the price first.
+description: "Make Japanese stories, manga (4-koma, pages, webtoon), vertical short videos, story bibles and real-city 3D scenes with BunCho from the terminal (the `buncho` CLI). Use when the user asks to write a story or script, turn a story into manga or a short video, check a manuscript for contradictions, or build a Japanese city scene. Every call is paid in DREAM from the user's BunCho account; always show the price first."
 ---
 
 # BunCho CLI

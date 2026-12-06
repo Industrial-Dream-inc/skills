@@ -14,6 +14,26 @@ npx skills add Industrial-Dream-inc/skills
 | `buncho-novel-to-manga` | Story or novel → lettered manga (4-koma, pages, webtoon) |
 | `buncho-manga-to-short` | Manga script → vertical short video |
 | `buncho-series` | Keep characters and settings fixed across episodes |
+| `buncho-manga` | Story → lettered manga pages, 4-koma or webtoon; redraw one panel |
+| `buncho-4koma` | Four-panel comic strip (起承転結) |
+| `buncho-webtoon` | Vertical-scroll webtoon, one episode (or several chapters) at a time |
+| `buncho-short-drama` | Script → vertical short drama (9:16 mp4), staged render |
+| `buncho-story-bible` | Story bible, contradiction / foreshadowing check, "what changes if" |
+| `buncho-character-consistency` | Same faces, clothes and names across episodes and videos |
+| `buncho-3d-city` | Real Japanese city block as 3D (splat + collision mesh) |
+| `buncho-3d-model` | 3D model (GLB / STL / OBJ) from a line or an image (MCP only) |
+| `buncho-ad-design` | Banner / flyer / poster drafts, background render, export (MCP only) |
+
+Every skill works through the BunCho MCP server (`https://bun-cho.work/mcp`) and,
+except the two marked MCP only, also through the `buncho` CLI.
+
+## ClawHub
+
+```sh
+npm i -g clawhub
+clawhub login                       # GitHub sign-in
+for d in skills/*/; do clawhub skill publish "$d" --slug "$(basename "$d")" --changelog "Initial release"; done
+```
 
 ## Claude Code plugin
 

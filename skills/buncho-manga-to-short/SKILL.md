@@ -1,6 +1,6 @@
 ---
 name: buncho-manga-to-short
-description: Make a vertical short video (9:16 mp4, for Shorts/Reels/TikTok promos) from a story, script or the same text used for a manga, with BunCho. Use when the user wants a short drama or a teaser for a manga episode. Requires the buncho CLI.
+description: "Make a vertical short video (9:16 mp4, for Shorts/Reels/TikTok promos) from a story, script or the same text used for a manga, with BunCho. Use when the user wants a short drama or a teaser for a manga episode. Requires the buncho CLI."
 ---
 
 # Story or manga → short video

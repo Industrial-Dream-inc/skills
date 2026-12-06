@@ -1,6 +1,6 @@
 ---
 name: buncho-series
-description: Run a multi-episode series with BunCho that keeps the same characters - fixed character sheet, continuity checks, webtoon episodes and a short promo video per episode - and redo only what failed. Use for requests like "a 10-episode romance webtoon with consistent characters, checked for contradictions, plus a 15-second promo for each episode".
+description: "Run a multi-episode series with BunCho that keeps the same characters - fixed character sheet, continuity checks, webtoon episodes and a short promo video per episode - and redo only what failed. Use for requests like \"a 10-episode romance webtoon with consistent characters, checked for contradictions, plus a 15-second promo for each episode\"."
 ---
 
 # Series with the same characters

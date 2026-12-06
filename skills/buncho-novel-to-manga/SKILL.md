@@ -1,6 +1,6 @@
 ---
 name: buncho-novel-to-manga
-description: Turn a novel, chapter or short story into lettered manga with BunCho (4-koma, pages or vertical webtoon). Use when the user has prose and wants it as manga or webtoon. Requires the buncho CLI (see the buncho skill).
+description: "Turn a novel, chapter or short story into lettered manga with BunCho (4-koma, pages or vertical webtoon). Use when the user has prose and wants it as manga or webtoon. Requires the buncho CLI (see the buncho skill)."
 ---
 
 # Novel → manga

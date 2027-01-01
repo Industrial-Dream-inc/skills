@@ -33,7 +33,7 @@ metadata:
 3. Make: `make_manga(estimate_id, idempotency_key)` — CLI:
    `buncho manga create --story story.md --format page --wait --max-dream <agreed>`.
 4. Poll `job_status(project_id)` until done (CLI: `--wait`). Show the pages.
-5. A wrong panel: `estimate(action="edit_panel", project_id, panel_id, instruction)`
+5. A wrong panel: `estimate(action="edit_panel", project_id, page, panel, instruction)`
    → OK → `edit_panel`. Only that panel is redrawn. Finer edits: `editor_url`
    opens the same project in BunCho Studio.
 6. Download (CLI): `buncho project export <job id> --format png --out page.png`.

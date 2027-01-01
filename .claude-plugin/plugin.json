@@ -1,7 +1,7 @@
 {
   "name": "buncho",
-  "version": "0.3.1",
-  "description": "BunCho for Claude Code: Japanese stories, manga, storyboard videos, thumbnails, ad designs, 3D models and real-city 3D in your BunCho account. Each generation shows the DREAM it will use and waits for your OK.",
+  "version": "0.4.0",
+  "description": "BunCho for Claude Code: images, video clips, Japanese stories, manga, storyboard videos, thumbnails, ad designs, 3D models and real-city 3D in your BunCho account. Each generation shows the DREAM it will use and waits for your OK.",
   "author": {
     "name": "Industrial Dream Inc.",
     "url": "https://bun-cho.work/developers"
@@ -16,6 +16,9 @@
   "termsOfServiceUrl": "https://bun-cho.work/terms",
   "repository": "https://github.com/Industrial-Dream-inc/skills",
   "keywords": [
+    "image generation",
+    "text to video",
+    "image to video",
     "manga",
     "webtoon",
     "4koma",

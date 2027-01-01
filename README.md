@@ -76,7 +76,30 @@ Each was made from the text shown, on 20 November 2026.
 | `buncho-game-asset` | 3D props and city scenes for a game engine (MCP only) |
 | `buncho-promo-video` | App, product or event promo: storyboard video from a short script |
 
-The skills in the first table use the MCP server only. The others also work through the `buncho` CLI, except those marked MCP only.
+**Recipes for a whole job** (steps, cost, checks; no promise of views, sales or income; MCP only)
+
+| Skill | What it does |
+|---|---|
+| `buncho-recipe-youtube-shorts` | a list of topics → checked Shorts drafts, with a DREAM limit |
+| `buncho-recipe-manga-episode` | one manga or webtoon episode, from outline to checked pages |
+| `buncho-recipe-short-drama` | a vertical short drama for a channel or client |
+| `buncho-recipe-game-trailer` | a game trailer from real gameplay plus story cuts |
+| `buncho-recipe-product-ad` | three product ads from the seller's own photos |
+| `buncho-recipe-picture-book` | a picture book in 12 spreads |
+
+The skills in the first table and the recipes use the MCP server only. The others also work through the `buncho` CLI, except those marked MCP only.
+
+## n8n workflows
+
+Two workflows to import into [n8n](https://n8n.io) (tested on n8n 2.50.24 against a mock of the API).
+Both ask for an estimate first, stop above the limit you set, and save a private draft.
+
+| File | What it does |
+|---|---|
+| [`n8n/rss-to-4koma-draft.json`](n8n/rss-to-4koma-draft.json) | A new item in your own RSS feed → four-panel comic draft |
+| [`n8n/table-to-vertical-video-draft.json`](n8n/table-to-vertical-video-draft.json) | A table row you marked `ready` → 9:16 video draft |
+
+They use an API key from <https://bun-cho.work/developers>, saved in n8n as a Bearer Auth credential.
 
 ## Setup per agent
 

@@ -63,3 +63,7 @@ Pricing and limits: <https://bun-cho.work/developers/pricing.json>
 
 日本語: AI エージェントから BunCho の小説・漫画・縦型動画・街の 3D を作るための Skills です。
 作る前に必ず見積もりを出し、払うのは人です。
+
+## License
+
+The skill files and manifests in this repository are under the [MIT License](LICENSE). The BunCho service, its name and its logo are not covered.

@@ -99,7 +99,7 @@ Both ask for an estimate first, stop above the limit you set, and save a private
 | [`n8n/rss-to-4koma-draft.json`](n8n/rss-to-4koma-draft.json) | A new item in your own RSS feed → four-panel comic draft |
 | [`n8n/table-to-vertical-video-draft.json`](n8n/table-to-vertical-video-draft.json) | A table row you marked `ready` → 9:16 video draft |
 
-They use an API key from <https://bun-cho.work/developers>, saved in n8n as a Bearer Auth credential.
+They use an API key from <https://bun-cho.work/developers?utm_source=github&utm_medium=readme&utm_campaign=n8n>, saved in n8n as a Bearer Auth credential.
 
 ## Setup per agent
 

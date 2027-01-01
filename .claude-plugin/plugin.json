@@ -1,13 +1,32 @@
 {
   "name": "buncho",
-  "version": "0.2.0",
-  "description": "BunCho for Claude Code: Japanese stories, manga, vertical short videos and real-city 3D, paid per call in DREAM. Skills for story → manga → short video and multi-episode series, plus the BunCho MCP server.",
+  "version": "0.3.0",
+  "description": "BunCho for Claude Code: Japanese stories, manga, storyboard videos, thumbnails, ad designs, 3D models and real-city 3D in your BunCho account. Each generation shows the DREAM it will use and waits for your OK.",
   "author": {
     "name": "Industrial Dream Inc.",
     "url": "https://bun-cho.work/developers"
   },
   "homepage": "https://bun-cho.work/developers",
   "license": "UNLICENSED",
-  "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://bun-cho.work/privacy"
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://bun-cho.work/privacy",
+  "displayName": "BunCho",
+  "documentationUrl": "https://bun-cho.work/en/studio/connect",
+  "supportUrl": "https://bun-cho.work/contact",
+  "termsOfServiceUrl": "https://bun-cho.work/terms",
+  "repository": "https://github.com/Industrial-Dream-inc/skills",
+  "keywords": [
+    "manga",
+    "webtoon",
+    "4koma",
+    "storyboard",
+    "short video",
+    "thumbnail",
+    "ad design",
+    "game asset",
+    "3d model",
+    "story bible",
+    "novel",
+    "japanese"
+  ]
 }

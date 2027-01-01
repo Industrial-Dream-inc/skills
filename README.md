@@ -44,6 +44,14 @@ for d in skills/*/; do clawhub skill publish "$d" --slug "$(basename "$d")" --ch
 
 The plugin adds these skills and the BunCho MCP server (`https://bun-cho.work/mcp`, OAuth).
 
+## Gemini CLI extension
+
+```sh
+gemini extensions install https://github.com/Industrial-Dream-inc/skills
+```
+
+The extension adds these skills and the BunCho MCP server. Sign in with `/mcp auth buncho`.
+
 ## CLI
 
 ```sh

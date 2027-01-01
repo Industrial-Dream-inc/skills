@@ -47,3 +47,12 @@ For each episode N:
 
 `buncho project export <job> --out ...` for each episode and promo, and give the
 user the list (episode → webtoon pages, promo mp4).
+
+## Rules (every time)
+
+1. **Price first.** Get the estimate (`estimate` over MCP, `buncho cost ...` in the CLI), tell the
+   user the DREAM it will use, and start only after they say OK. Pass `--max-dream <agreed>`.
+2. **The user pays.** If DREAM is not enough (`insufficient_credits`, CLI exit 2), tell the user
+   how much is missing and that prices are at <https://bun-cho.work/pricing>. Do not buy
+   anything yourself.
+3. Never retry a paid step in a loop.

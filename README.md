@@ -26,9 +26,28 @@ npx skills add Industrial-Dream-inc/skills
 | `buncho-thumbnail` | Video or article thumbnail: three directions, then an editable draft (MCP only) |
 | `buncho-game-asset` | 3D props and city scenes for a game engine (MCP only) |
 | `buncho-promo-video` | App, product or event promo: storyboard video from a short script |
+| `buncho-recipe-youtube-shorts` | Recipe: a list of topics → checked Shorts drafts, with a DREAM limit (MCP only) |
+| `buncho-recipe-manga-episode` | Recipe: one manga or webtoon episode, from outline to checked pages (MCP only) |
+| `buncho-recipe-short-drama` | Recipe: a vertical short drama for a channel or client (MCP only) |
+| `buncho-recipe-game-trailer` | Recipe: a game trailer from real gameplay plus story cuts (MCP only) |
 
 Every skill works through the BunCho MCP server (`https://bun-cho.work/mcp`) and,
 except those marked MCP only, also through the `buncho` CLI.
+
+The recipes describe a whole job: steps, how to work out the cost, and what to check before you
+hand it over. They do not promise views, sales or income.
+
+## n8n workflows
+
+Two workflows to import into [n8n](https://n8n.io) (tested on n8n 2.50.24 against a mock of the API).
+Both ask for an estimate first, stop above the limit you set, and save a private draft.
+
+| File | What it does |
+|---|---|
+| [`n8n/rss-to-4koma-draft.json`](n8n/rss-to-4koma-draft.json) | A new item in your own RSS feed → four-panel comic draft |
+| [`n8n/table-to-vertical-video-draft.json`](n8n/table-to-vertical-video-draft.json) | A table row you marked `ready` → 9:16 video draft |
+
+They use an API key from <https://bun-cho.work/developers>, saved in n8n as a Bearer Auth credential.
 
 ## ClawHub
 

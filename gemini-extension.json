@@ -1,6 +1,6 @@
 {
   "name": "buncho",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "BunCho: write Japanese stories and turn them into lettered manga, webtoons and vertical short videos. Every generation shows a DREAM estimate first and is paid from your BunCho account.",
   "mcpServers": {
     "buncho": { "httpUrl": "https://bun-cho.work/mcp" }

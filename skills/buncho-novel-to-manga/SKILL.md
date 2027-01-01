@@ -24,3 +24,9 @@ Formats: `4koma` (four-panel strip), `page` (Japanese manga page), `webtoon`
 (vertical scroll). Do not start the next episode until the user has seen the
 previous one, unless they asked for the whole run up front and agreed to the
 total price.
+
+## The user pays
+
+If DREAM is not enough (`insufficient_credits`, CLI exit 2), tell the user how much is missing
+and that prices are at <https://bun-cho.work/pricing>. Do not buy anything yourself. Never retry
+a paid step in a loop.

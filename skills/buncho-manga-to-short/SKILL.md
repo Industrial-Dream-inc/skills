@@ -20,3 +20,9 @@ description: "Make a vertical short video (9:16 mp4, for Shorts/Reels/TikTok pro
 The video is made from the script text. Making a video directly from an
 existing manga project id is not available in the CLI yet; reuse the same
 story text and the characters from the story bible.
+
+## The user pays
+
+If DREAM is not enough (`insufficient_credits`, CLI exit 2), tell the user how much is missing
+and that prices are at <https://bun-cho.work/pricing>. Do not buy anything yourself. Never retry
+a paid step in a loop.

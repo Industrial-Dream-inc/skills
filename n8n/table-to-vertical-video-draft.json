@@ -1192,7 +1192,7 @@
         -120
       ],
       "parameters": {
-        "content": "## Make vertical video drafts from a table of scripts with BunCho\n\nFor people who post short videos and keep their ideas in a list. Nothing is uploaded: every video is kept as a private draft until you have watched it.\n\n### How it works\n1. Takes one row whose `status` is `ready`. Typing `ready` is your approval of that script.\n2. Asks BunCho how much DREAM (BunCho's credit) the video will use.\n3. Starts only if the estimate is inside the limit you set and your account has enough DREAM. If not, the row says `needs_you` and nothing is spent.\n4. Waits until the 9:16 video is ready, then writes the video link and the edit link in the same row.\n\n### Setup\n- Create an API key at bun-cho.work/developers and save it as a **Bearer Auth** credential. Select it in the three BunCho request nodes.\n- In **Settings**, set `max_dream`, the most one video may use.\n- Run it once by hand. It creates the table **BunCho video list**.\n- Add a row: `title`, `text` (4-8 short scenes) and `status` = `ready`. Run it again and watch the result.\n\n### Customization\nChange the schedule, `language` (`ja`, `en`), or `aspect` in **Make Vertical Video** (`16:9`, `1:1`). To try a row again, set `status` back to `ready`.",
+        "content": "## Make vertical video drafts from a table of scripts with BunCho\n\nFor people who post short videos and keep their ideas in a list. Nothing is uploaded: every video is kept as a private draft until you have watched it.\n\n### How it works\n1. Takes one row whose `status` is `ready`. Typing `ready` is your approval of that script.\n2. Asks BunCho how much DREAM (BunCho's credit) the video will use.\n3. Starts only if the estimate is inside the limit you set and your account has enough DREAM. If not, the row says `needs_you` and nothing is spent.\n4. Waits until the 9:16 video is ready, then writes the video link and the edit link in the same row.\n\n### Setup\n- Create an API key at [bun-cho.work/developers](https://bun-cho.work/developers?utm_source=n8n&utm_medium=template&utm_campaign=table_video) and save it as a **Bearer Auth** credential. Select it in the three BunCho request nodes.\n- In **Settings**, set `max_dream`, the most one video may use.\n- Run it once by hand. It creates the table **BunCho video list**.\n- Add a row: `title`, `text` (4-8 short scenes) and `status` = `ready`. Run it again and watch the result.\n\n### Customization\nChange the schedule, `language` (`ja`, `en`), or `aspect` in **Make Vertical Video** (`16:9`, `1:1`). To try a row again, set `status` back to `ready`.",
         "width": 560,
         "height": 760,
         "color": 1
@@ -1240,7 +1240,7 @@
         -40
       ],
       "parameters": {
-        "content": "## Price first\nNothing starts above your limit. Rows marked `needs_you` wait for you; only you can buy DREAM.",
+        "content": "## Price first\nNothing starts above your limit. Rows marked `needs_you` wait for you; only you can buy [DREAM](https://bun-cho.work/pricing?utm_source=n8n&utm_medium=template&utm_campaign=table_video).",
         "width": 700,
         "height": 720,
         "color": 7

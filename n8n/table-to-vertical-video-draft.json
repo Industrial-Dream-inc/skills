@@ -181,7 +181,16 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ action: 'video', text: $('Get One Ready Row').item.json.text }) }}"
+        "jsonBody": "={{ JSON.stringify({ action: 'video', text: $('Get One Ready Row').item.json.text }) }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-BunCho-Client",
+              "value": "n8n"
+            }
+          ]
+        }
       },
       "onError": "continueErrorOutput",
       "retryOnFail": true,
@@ -515,6 +524,10 @@
         "headerParameters": {
           "parameters": [
             {
+              "name": "X-BunCho-Client",
+              "value": "n8n"
+            },
+            {
               "name": "Idempotency-Key",
               "value": "={{ ('n8n-' + $execution.id + '-' + ($('Get One Ready Row').item.json.id)).hash('sha256').slice(0, 64) }}"
             }
@@ -557,6 +570,15 @@
         "genericAuthType": "httpBearerAuth",
         "options": {
           "timeout": 60000
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-BunCho-Client",
+              "value": "n8n"
+            }
+          ]
         }
       },
       "onError": "continueErrorOutput",
@@ -687,10 +709,10 @@
           "mappingMode": "defineBelow",
           "value": {
             "status": "draft",
-            "dream": "={{ $json.dream }}",
+            "dream": "={{ $json.dream.net }}",
             "job_id": "={{ $('Make Vertical Video').first().json.id }}",
             "draft_url": "={{ $json.result.editor_url }}",
-            "media_url": "={{ $json.result.video_url }}",
+            "media_url": "={{ $json.result.video_url || '' }}",
             "note": "Watch or read it all before you publish."
           },
           "matchingColumns": [],

@@ -9,6 +9,7 @@
     {
       "name": "buncho",
       "source": "./",
+      "version": "0.4.0",
       "description": "BunCho skills (image, video clip, story, manga, storyboard video, thumbnail, game assets, series) and the BunCho MCP server."
     }
   ]

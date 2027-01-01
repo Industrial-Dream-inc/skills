@@ -30,7 +30,7 @@ connection's monthly DREAM limit on the sign-in page.
    out to compare. Show the `options` with DREAM, length and wait, and let the user choose.
    For another model, estimate again with that `model`. See `buncho-models` for the list.
 4. After OK: `make_clip(estimate_id, idempotency_key)` → `job_status(project_id, kind)` with
-   `kind` `clip` every 20-30 seconds. `done` gives `video_url`; `failed` means no DREAM was used. For `asset_pending`, wait
+   `kind` `clip` every 20-30 seconds. `done` gives `video_url`; `failed` means the DREAM is returned. For `asset_pending`, wait
    about 10 seconds and call again with the same key.
 5. Watch it with the user. Change one thing at a time. Another model gives a different
    clip, not a sharper copy of the draft.
@@ -46,7 +46,8 @@ ffmpeg -i clip.mp4 -an -vf "scale=1280:-2" -c:v libx264 -crf 28 -pix_fmt yuv420p
 
 ## Limits
 
-- 3-45 seconds depending on the model. A seamless loop is not guaranteed.
+- 3-45 seconds depending on the model; `standard` makes 3-7 seconds at 480p and draws the
+  first picture before it moves it. A seamless loop is not guaranteed.
 - Hands, letters and fast motion often fail. No real people's faces or adult content.
 
 ## Rules (every time)
@@ -56,7 +57,7 @@ ffmpeg -i clip.mp4 -an -vf "scale=1280:-2" -c:v libx264 -crf 28 -pix_fmt yuv420p
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse
    it only to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs
-   paid DREAM (`paid_credits_required`), say so plainly and that prices are at
+   paid DREAM (`paid_credits_required` or `paid_dream_required`), say so plainly and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they
    chose when connecting).

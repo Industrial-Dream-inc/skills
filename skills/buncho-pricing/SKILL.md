@@ -27,11 +27,16 @@ connection's monthly DREAM limit on the sign-in page.
 2. For a clip or an image, `options` has up to three models with `dream`, `max_dream`,
    `seconds`, `resolution`, `wait` and `usable`. To compare others, call again with each
    `model` and the same text, length and shape.
-3. Show a small table: model, length, size, DREAM, wait, and whether it needs paid DREAM.
+3. Show a small table: model, length, size, DREAM, wait, and whether the user's DREAM covers it (`usable`).
    Sort by DREAM when the user asks for the cheapest, and name what is given up (size,
    length, wait).
-4. `balance` shows the DREAM left and this connection's monthly limit.
-5. Several clips: multiply, and say that each clip needs its own estimate and OK.
+4. Free DREAM runs `standard` with no extra limit. It covers the other models up to 100 DREAM
+   a month per person, within a daily limit shared by all users; one job over 100 DREAM needs
+   paid DREAM.
+5. A `standard` clip from text only also makes its first picture, so it uses a little more than
+   one that starts from a picture.
+6. `balance` shows the DREAM left and this connection's monthly limit.
+7. Several clips: multiply, and say that each clip needs its own estimate and OK.
 
 Do not quote prices from memory or from this file. Prices change.
 
@@ -54,7 +59,7 @@ DREAM is BunCho's credit. What one DREAM costs depends on the plan or pack:
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse
    it only to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs
-   paid DREAM (`paid_credits_required`), say so plainly and that prices are at
+   paid DREAM (`paid_credits_required` or `paid_dream_required`), say so plainly and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they
    chose when connecting).

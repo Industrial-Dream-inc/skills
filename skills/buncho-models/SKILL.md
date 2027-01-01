@@ -25,9 +25,9 @@ field shows the current names.
 
 **Video (`make_clip`)**
 
-| `model` | Size | Length | End picture | Wait in one test each, 2 January 2027 |
+| `model` | Size | Length | End picture | Wait (external models: one test each, 2 January 2027) |
 |---|---|---|---|---|
-| `standard` | see estimate | 5-10 s | no | see estimate |
+| `standard` | 480p | 3-7 s | no | about 2-4 minutes, longer when busy |
 | `seedance-2.6-flash` | 720p | 4-30 s | yes | 4 s clip: about 1 minute |
 | `seedance-2.6` | 720p | 4-30 s | yes | 4 s clip: about 4 minutes |
 | `kling-4.5-preview` | 1080p | 3-45 s | yes | 3 s clip: about 6 minutes; can reach about 40 |
@@ -41,13 +41,15 @@ Also: `kling-4`, `minimax-h3`, `minimax-h3-max-turbo`, `wan-3`, `veo-3.1-fast`.
 ## Choose with the user
 
 1. Ask what matters most: DREAM, wait, 1080p, length, or an end picture.
-2. Lowest DREAM or first try: `standard`. It also works with free DREAM.
+2. Lowest DREAM or first try: `standard`. It runs on any DREAM, free or paid.
 3. A quick clip with a named model: `seedance-2.6-flash`.
 4. 1080p or longer than 30 seconds: `kling-4.5-preview`. It always has sound, is a preview,
    and its wait varies a lot.
 5. `kling-4.5-preview-480p` uses less DREAM but was the slowest in the test. Do not offer
    it as the quick option.
-6. Every model except `standard` needs paid DREAM. The estimate shows `usable`.
+6. The other models run on paid DREAM. Free DREAM covers them up to 100 DREAM a month per
+   person, within a daily limit shared by all users; one job over 100 DREAM needs paid DREAM.
+   The estimate shows `usable`.
 7. Get real numbers: `estimate(action="make_clip", text=..., seconds=5, model=...)` uses no
    DREAM and returns up to three `options`. See `buncho-pricing`.
 
@@ -66,7 +68,7 @@ memory. If the user wants a model BunCho does not have, say that it is not avail
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse
    it only to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs
-   paid DREAM (`paid_credits_required`), say so plainly and that prices are at
+   paid DREAM (`paid_credits_required` or `paid_dream_required`), say so plainly and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they
    chose when connecting).

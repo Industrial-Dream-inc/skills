@@ -33,7 +33,7 @@ in the browser (OAuth). You choose this connection's monthly DREAM limit on the 
 
 ## Cost
 
-No finished book has been made with this recipe yet. On 2 January 2027 one picture was 0.99 DREAM on `standard` and 18.03 on `nano-banana-2.1`; a book is 12 pictures, a cover and the redos. BunCho's prices can change; `estimate` is the amount that applies.
+No finished book has been made with this recipe yet. On 2 January 2027 one picture was 0.81 DREAM on `standard` and 18.03 on `nano-banana-2.1`; a book is 12 pictures, a cover and the redos. BunCho's prices can change; `estimate` is the amount that applies.
 
 Work the cost out before taking a job or planning a month:
 
@@ -43,7 +43,7 @@ total cost    = material cost + hours of work × hourly rate + other tools + fee
 ```
 
 - DREAM per piece: take it from `estimate` for the real text, not from the samples here.
-- Redos: a picture cannot use another picture as a guide, so the hero will drift. Plan three tries per spread.
+- Redos: each picture is made from text alone in this recipe, so the hero will drift. Plan three tries per spread.
 - Price per DREAM: on the user's own receipt or at <https://bun-cho.work/pricing>.
 - Hours: time the first piece and use that. Checking and fixing count as work.
 
@@ -66,7 +66,7 @@ Not measured. Choosing among the tries takes longer than making them.
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse it only
    to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs paid
-   DREAM (`paid_credits_required`), say so and that prices are at
+   DREAM (`paid_credits_required` or `paid_dream_required`), say so and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they chose).
 5. Do not publish, upload or send the result. The user does that.

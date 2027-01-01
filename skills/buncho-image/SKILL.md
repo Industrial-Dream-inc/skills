@@ -29,13 +29,13 @@ connection's monthly DREAM limit on the sign-in page.
    the user choose. For another model, estimate again with that `model`.
 4. After OK: `make_image(estimate_id, idempotency_key)` → `job_status(project_id, kind)` with
    `kind` `image` every 20-30 seconds. `done` gives `image_url` and `image_asset_id`;
-   `failed` means no DREAM was used.
+   `failed` means the DREAM is returned.
 5. Show the picture. To change it, change one thing in the prompt and make a new estimate.
 6. To make it move, pass `image_asset_id` to the `buncho-image-to-video` skill.
 
 ## Limits
 
-- It cannot take a picture as input: no editing, background removal, or reference images.
+- This skill starts from text only. It does not edit a picture or remove a background.
 - No real people's faces, other people's characters, or adult content.
 
 ## Rules (every time)
@@ -45,7 +45,7 @@ connection's monthly DREAM limit on the sign-in page.
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse
    it only to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs
-   paid DREAM (`paid_credits_required`), say so plainly and that prices are at
+   paid DREAM (`paid_credits_required` or `paid_dream_required`), say so plainly and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they
    chose when connecting).

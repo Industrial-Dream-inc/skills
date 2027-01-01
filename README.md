@@ -16,7 +16,7 @@ Checked on 2 January 2027. The estimate shown before each run is the amount that
 
 | Video, 5 seconds | `model` | Size | DREAM |
 |---|---|---|---|
-| BunCho standard (LTX-2.5) | `standard` | see estimate | 25 |
+| BunCho standard | `standard` | 480p | 20 |
 | MiniMax H3 Max Turbo | `minimax-h3-max-turbo` | 768p | 72.94 |
 | Kling 4.5 Preview | `kling-4.5-preview-480p` | 480p | 120.34 |
 | Wan 3.0 | `wan-3` | 720p | 182.32 |
@@ -26,12 +26,14 @@ Checked on 2 January 2027. The estimate shown before each run is the amount that
 
 | One image | `model` | DREAM |
 |---|---|---|
-| BunCho standard (FLUX 3 Image Klein) | `standard` | 0.99 |
+| BunCho standard | `standard` | 0.81 |
 | Nano Banana 2.1 | `nano-banana-2.1` | 18.03 |
-| Seedream 5.5 | `seedream-5.5` | 18.51 |
+| Seedream 5.5 | `seedream-5.5` | see estimate |
 | GPT Image 2.6 Flare | `gpt-image-2.6-flare` | 81.21 |
 
-Every model except `standard` runs on paid DREAM (a monthly plan's DREAM or a DREAM pack). What one DREAM costs: <https://bun-cho.work/pricing>. Model names belong to their owners; BunCho is not affiliated with them.
+The video figures are for a clip that starts from a picture. From text only, the first picture may be added: on `standard`, 20.81 DREAM in total.
+
+`standard` runs on any DREAM, free or paid. Free DREAM also covers the other models, up to 100 DREAM a month per person and within a daily limit shared by all users; one job over 100 DREAM needs paid DREAM. Paid DREAM is a monthly plan's DREAM or a DREAM pack; packs are for accounts on a monthly or yearly plan, including the trial. What one DREAM costs: <https://bun-cho.work/pricing>. Model names belong to their owners; BunCho is not affiliated with them.
 
 ## Made with BunCho
 
@@ -113,6 +115,14 @@ They use an API key from <https://bun-cho.work/developers?utm_source=github&utm_
 ```
 
 The plugin adds these skills and the BunCho MCP server. Run `/mcp` to sign in.
+
+To add only the MCP server, without the plugin:
+
+```sh
+claude mcp add --transport http buncho https://bun-cho.work/mcp
+```
+
+Then run `/mcp` and choose **buncho** to sign in.
 
 ### Gemini CLI
 

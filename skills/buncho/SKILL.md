@@ -28,7 +28,7 @@ If `BUNCHO_API_KEY` (bk_live_...) is set, the CLI uses it instead.
 
 1. **Price first.** Before anything that spends DREAM, run `buncho cost <kind> ...`
    (same as `buncho estimate`) and tell the user the DREAM and the yen guide
-   (1 DREAM ≈ ¥0.73 incl. tax). Start only after they agree.
+   (1 DREAM ≈ ¥0.71 incl. tax). Start only after they agree.
 2. **Always pass `--max-dream`** with the amount the user agreed to. The CLI
    stops before starting if the price is higher (exit code 3).
 3. **Do not loop.** Each paid command runs once. The CLI adds an

@@ -34,7 +34,7 @@ in the browser (OAuth). You choose this connection's monthly DREAM limit on the 
 
 ## Cost
 
-No finished ad has been made with this recipe yet. On 2 January 2027 a 5-second clip was 25 DREAM on `standard` and 464.66 on `seedance-2.6`; multiply by the number of shots. BunCho's prices can change; `estimate` is the amount that applies.
+No finished ad has been made with this recipe yet. On 2 January 2027 a 5-second clip from a picture was 20 DREAM on `standard` (480p) and 464.66 on `seedance-2.6`; multiply by the number of shots. BunCho's prices can change; `estimate` is the amount that applies.
 
 Work the cost out before taking a job or planning a month:
 
@@ -68,7 +68,7 @@ Not measured. `estimate` shows the usual wait for each model; add editing.
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse it only
    to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs paid
-   DREAM (`paid_credits_required`), say so and that prices are at
+   DREAM (`paid_credits_required` or `paid_dream_required`), say so and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they chose).
 5. Do not publish, upload or send the result. The user does that.

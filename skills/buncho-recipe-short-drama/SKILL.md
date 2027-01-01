@@ -68,7 +68,7 @@ Sample: <https://bun-cho.work/static/developers/drama-bento.mp4>
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse it only
    to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs paid
-   DREAM (`paid_credits_required`), say so and that prices are at
+   DREAM (`paid_credits_required` or `paid_dream_required`), say so and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they chose).
 5. Do not publish, upload or send the result. The user does that.

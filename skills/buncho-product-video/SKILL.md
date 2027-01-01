@@ -30,7 +30,7 @@ connection's monthly DREAM limit on the sign-in page.
 4. `estimate(action="make_clip", image_url, rights_confirmed, text=..., seconds=5, aspect=...)`.
    Show the `options` with DREAM and wait.
 5. After OK: `make_clip(estimate_id, idempotency_key)` → `job_status(project_id, kind)` with
-   `kind` `clip`. `done` gives `video_url`; `failed` means no DREAM was used. For `asset_pending`, wait
+   `kind` `clip`. `done` gives `video_url`; `failed` means the DREAM is returned. For `asset_pending`, wait
    about 10 seconds and call again with the same key.
 6. Compare with the real product: label, shape, colour, number of parts. If the clip
    changes the product, do not use it in an ad.
@@ -49,7 +49,7 @@ connection's monthly DREAM limit on the sign-in page.
 2. **One request, one key.** Send a fresh `idempotency_key` per new request; reuse
    it only to retry the same request. Never retry a paid step in a loop.
 3. **The user pays.** If DREAM is not enough (`insufficient_credits`), or the model needs
-   paid DREAM (`paid_credits_required`), say so plainly and that prices are at
+   paid DREAM (`paid_credits_required` or `paid_dream_required`), say so plainly and that prices are at
    <https://bun-cho.work/pricing>. Do not buy anything yourself.
 4. Stop and tell the user on `connection_budget_exceeded` (the monthly limit they
    chose when connecting).

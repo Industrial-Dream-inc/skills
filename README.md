@@ -23,9 +23,12 @@ npx skills add Industrial-Dream-inc/skills
 | `buncho-3d-city` | Real Japanese city block as 3D (splat + collision mesh) |
 | `buncho-3d-model` | 3D model (GLB / STL / OBJ) from a line or an image (MCP only) |
 | `buncho-ad-design` | Banner / flyer / poster drafts, background render, export (MCP only) |
+| `buncho-thumbnail` | Video or article thumbnail: three directions, then an editable draft (MCP only) |
+| `buncho-game-asset` | 3D props and city scenes for a game engine (MCP only) |
+| `buncho-promo-video` | App, product or event promo: storyboard video from a short script |
 
 Every skill works through the BunCho MCP server (`https://bun-cho.work/mcp`) and,
-except the two marked MCP only, also through the `buncho` CLI.
+except those marked MCP only, also through the `buncho` CLI.
 
 ## ClawHub
 

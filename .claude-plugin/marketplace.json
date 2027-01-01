@@ -1,6 +1,6 @@
 {
   "name": "buncho",
-  "description": "BunCho: Japanese manga, webtoon, 4-koma, short drama, story bible and real-city 3D from Claude, paid per call in DREAM after an estimate.",
+  "description": "BunCho: Japanese manga, webtoon, 4-koma, short drama, story bible and real-city 3D from Claude, paid per call in DREAM after an estimate you approve.",
   "owner": {
     "name": "Industrial Dream Inc.",
     "url": "https://bun-cho.work/developers"
@@ -9,7 +9,7 @@
     {
       "name": "buncho",
       "source": "./",
-      "description": "BunCho skills (story → manga → short video, series) and the BunCho MCP server."
+      "description": "BunCho skills (story, manga, storyboard video, thumbnail, game assets, series) and the BunCho MCP server."
     }
   ]
 }

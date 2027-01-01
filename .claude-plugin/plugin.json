@@ -7,7 +7,7 @@
     "url": "https://bun-cho.work/developers"
   },
   "homepage": "https://bun-cho.work/developers",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://bun-cho.work/privacy"
 }

@@ -33,7 +33,7 @@ Checked on 2 January 2027. The estimate shown before each run is the amount that
 
 The video figures are for a clip that starts from a picture. From text only, the first picture may be added: on `standard`, 20.81 DREAM in total.
 
-`standard` runs on any DREAM, free or paid. Free DREAM also covers the other models, up to 100 DREAM a month per person and within a daily limit shared by all users; one job over 100 DREAM needs paid DREAM. Paid DREAM is a monthly plan's DREAM or a DREAM pack; packs are for accounts on a monthly or yearly plan, including the trial. What one DREAM costs: <https://bun-cho.work/pricing>. Model names belong to their owners; BunCho is not affiliated with them.
+`standard` runs on any DREAM, free or paid. Free DREAM also covers the other models, up to 100 DREAM a month per person and within a daily limit shared by all users; one job over 100 DREAM needs paid DREAM. Paid DREAM is a monthly plan's DREAM or a DREAM pack; when you connect an AI app or use an API key, you can buy a pack without a monthly plan (on the website itself, packs are for plan members). What one DREAM costs: <https://bun-cho.work/pricing>. Model names belong to their owners; BunCho is not affiliated with them.
 
 ## Made with BunCho
 

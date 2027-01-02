@@ -1,5 +1,7 @@
 # BunCho skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-industrial-dream-inc-skills-091bda63/badge.svg)](https://www.tensorblock.co/mcp/servers/github-industrial-dream-inc-skills-091bda63)
+
 Make images, video clips, manga, short dramas and 3D from your AI agent, with the [BunCho](https://bun-cho.work/developers) MCP server.
 
 ```sh
